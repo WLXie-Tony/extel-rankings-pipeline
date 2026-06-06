@@ -1,0 +1,28 @@
+# === Secrets — NEVER commit ===
+.env
+**/.env
+*.key
+*.pem
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# === Research data & outputs (PII / proprietary — provide your own, do not publish) ===
+extel_pipeline_output/
+Agenda_RA_star_analysts/
+*.sqlite
+*.csv
+*.tsv
+*.jsonl
+*.xlsx
+*.xls
+*.docx
+*.pdf
+
+# === OS ===
+.DS_Store
+Thumbs.db
